@@ -1,0 +1,4 @@
+# Install with: pip install -r requirements.txt
+num2words>=0.5.14
+reportlab>=4.5.1
+streamlit>=1.58.0

@@ -1,0 +1,14 @@
+[project]
+name = "labex-quotation-generator"
+version = "1.0.0"
+description = "Generate LABEX-style quotation PDFs from JSON or a Streamlit UI"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "num2words>=0.5.14",
+    "reportlab>=4.5.1",
+    "streamlit>=1.58.0",
+]
+
+[project.scripts]
+quotation-pdf = "quotation_generator:main"

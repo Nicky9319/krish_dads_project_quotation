@@ -1,0 +1,47 @@
+{
+  "reference_number": "LBX.SCEH.0526.30.1333",
+  "use_current_date": true,
+  "date": null,
+  "kind_attn": "Dr. Anil Tiwari",
+  "to": {
+    "name": "Dr. Shroff's Charity Eye Hospital",
+    "address_lines": [
+      "5027, Kedarnath Road,",
+      "Daryaganj",
+      "New Delhi"
+    ]
+  },
+  "brand_name": "Medchemexpres",
+  "defaults": {
+    "quantity": 1,
+    "qty_unit": "Pack",
+    "discount_percent": 20,
+    "gst_percent": 5,
+    "pack_size": "50 ug"
+  },
+  "line_items": [
+    {
+      "category_number": "HY-P7025",
+      "product_description": "IFN-gamma Protein, Human",
+      "pack_size": "50 ug",
+      "price": 12960.0,
+      "quantity": 1
+    },
+    {
+      "category_number": "HY-P7041",
+      "product_description": "IL-33 Protein, Human",
+      "pack_size": "50 ug",
+      "price": 37800.0,
+      "quantity": 1
+    }
+  ],
+  "terms": {
+    "delivery": "Within 3 – 4 weeks",
+    "freight": "Nil",
+    "payment": "100% on delivery of material",
+    "validity": "60 days."
+  },
+  "output_pdf": "output/quotation.pdf",
+  "stamp_path": "assets/stamp.png",
+  "doc_source": ""
+}
